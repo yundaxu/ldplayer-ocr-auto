@@ -1,0 +1,30 @@
+# 构建产物与目标文件
+/build/
+*.o
+
+# 运行产生的日志、截图和本机配置
+/logs/
+/screenshots/
+settings.ini
+*.log
+
+# 下载或生成的二进制（模型、DLL、安装包、导入库）
+# 模型与 ONNX Runtime 用 scripts\fetch_assets.py 下载
+# libonnxruntime.a 由构建时的 dlltool 从 onnxruntime.def 生成
+*.onnx
+*.dll
+*.exe
+*.a
+*.whl
+
+# 便携版 Inno Setup，体积大且可另装，不入库
+/tools/inno/
+
+# 本机编译器路径
+toolchain.local.bat
+
+# Python 与编辑器
+__pycache__/
+*.pyc
+.vs/
+.idea/

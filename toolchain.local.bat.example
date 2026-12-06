@@ -1,0 +1,4 @@
+@echo off
+rem Copy to toolchain.local.bat and point PATH at your MinGW64\bin.
+rem toolchain.local.bat is gitignored.
+set "PATH=C:\Dev-Cpp\MinGW64\bin;%PATH%"
